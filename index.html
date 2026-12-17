@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101522">
+<title>Nathan Run — Browser Lab</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#141d30;--line:#293650;--text:#f3f6ff;--muted:#aab6cc;--blue:#7c9cff;--cyan:#66e0df;--warn:#f6c66a}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 15% 0%,#1b2b50 0,transparent 45%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+main{width:min(900px,calc(100% - 32px));margin:0 auto;padding:56px 0}
+.kicker{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(38px,8vw,68px);line-height:1.02;letter-spacing:-.045em;margin:12px 0}
+.lead{color:var(--muted);font-size:18px;max-width:680px}
+.panel{background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:20px;padding:24px;margin-top:24px;box-shadow:0 18px 60px #0003}
+h2{font-size:20px;margin:0 0 12px}.status{display:inline-flex;align-items:center;gap:8px;border:1px solid #66502b;background:#382b17;color:var(--warn);padding:6px 11px;border-radius:999px;font-size:12px;font-weight:700}
+p{color:var(--muted)}ul{color:var(--muted);padding-left:20px}li{margin:7px 0}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+a.button{display:inline-block;text-decoration:none;color:#091020;background:linear-gradient(100deg,var(--blue),var(--cyan));font-weight:800;padding:13px 18px;border-radius:12px}
+a.secondary{color:var(--text);background:#202c43;border:1px solid var(--line)}
+small,footer{color:#8492ac}footer{margin-top:28px;font-size:12px}
+code{color:#d5e1ff;background:#0b1220;padding:2px 5px;border-radius:5px}
+</style>
+</head>
+<body><main>
+<div class="kicker">Browser experiment · GitHub Pages</div>
+<h1>Nathan Run<br>Browser Lab</h1>
+<p class="lead">An experimental portal for testing whether a Windows build can run in a browser using a WebAssembly-based Windows compatibility layer.</p>
+<section class="panel">
+<span class="status">Compatibility not confirmed</span>
+<h2>About this build</h2>
+<p>The uploaded Nathan Run package is a 64-bit Unity Windows build. Its graphics/runtime requirements are beyond what the current browser emulator reliably supports.</p>
+<ul>
+<li>The emulator can run some 64-bit Windows applications in a browser.</li>
+<li>Its own documentation recommends small, portable Win32/GDI apps.</li>
+<li>Direct3D-heavy games are currently impractical, and the emulator's own-EXE upload accepts a single executable rather than a complete Unity game folder.</li>
+</ul>
+<p>So this page is a real browser-emulator test portal, but it does <strong>not</strong> claim Nathan Run is playable yet. The game needs its companion files as well as its EXE.</p>
+<div class="actions">
+<a class="button" href="https://andrewnakas.github.io/Boxedwine64/" target="_blank" rel="noopener">Open 64-bit browser emulator ↗</a>
+<a class="button secondary" href="https://github.com/Badclown35/Nathan-Run" target="_blank" rel="noopener">Repository ↗</a>
+</div>
+</section>
+<section class="panel">
+<h2>What to expect</h2>
+<p>The emulator's first launch downloads a large runtime (roughly 196 MB according to its project documentation). Use a recent desktop browser if possible. Even if the emulator starts correctly, Nathan Run may fail during graphics initialization or when it looks for its Unity data folder.</p>
+<p><small>This portal does not upload your game to a third-party server. The emulator link opens the separate Boxedwine64 project; review its documentation before supplying files.</small></p>
+</section>
+<footer>Independent experiment. Not affiliated with Unity, Microsoft, or the Boxedwine project.</footer>
+</main></body></html>
